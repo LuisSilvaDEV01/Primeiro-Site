@@ -45,14 +45,9 @@ h2 {
     font-size: 1.2rem;
 }
 
-input[type="radio"], 
-input[type="checkbox"] {
-    accent-color: var(--verde_escuro);
-}
-
 input[type="text"],
 input[type="password"],
-input[type="date"],
+input[type="number"],
 input[type="email"] {
     width: 100%;
     padding: 0.6rem;
@@ -162,4 +157,17 @@ footer{
 a {
     text-decoration: none;
     color: var(--verde_claro);
+}
+
+.p1, .p5 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    accent-color: var(--verde_escuro);
+}
+
+#resultado {
+    font-size: 24px;
 }

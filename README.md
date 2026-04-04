@@ -2,7 +2,7 @@
 
 ## Descrição 
 
-Este projeto consiste em um quiz interativo, desenvolvido para aprendizado de HTML/CSS, além de praticar interação com usuário. 
+Este projeto consiste em um quiz interativo, desenvolvido para aprendizado de HTML, CSS e JavaScript, além de praticar interação com usuário. 
 
 O projeto foi desenvolvido com foco em aprendizado prático, organização do código e clareza na experiência d usuário.
 
@@ -11,6 +11,10 @@ O projeto foi desenvolvido com foco em aprendizado prático, organização do c�
 - Exibição dinâmica de perguntas
 
 - Perguntas e respostas de diferentes tipos
+
+- Manipulação de JavaScript para validar respostas
+
+- Criação de um gabarito dinâmico
 
 - Feedback ao final do quiz
 
@@ -22,17 +26,19 @@ A estrutura básica do projeto é organizada da seguinte forma:
 
 - page01.html → estrutura da página
 
-- sobre_mim.html → ideia de uma outra página para um "Sobre o autor"
-
 - outrosquizzes.html → ideia de uma página central para outros quizzes 
 
 - style.css → estilização do quiz
+
+-script.js → traz dinamicidade, funcionalidade e interatividade ao quiz
 
 ## Tecnologias Utilizadas 
 
 - HTML5
 
 - CSS3
+
+- JavaScript
 
 - Git e Github
 
@@ -43,6 +49,8 @@ Este projeto foi desenvolvido com fins educacionais, com objetivo de praticar:
 - Marcação básica de páginas web
 
 - Estilização de páginas web
+
+- Programação Web básica
 
 - Organização básica de projetos front-end
 
